@@ -112,6 +112,31 @@ h1{
     font-weight:bold;
 }
 
+.observacao{
+    margin-top:20px;
+    padding:15px;
+    border-radius:10px;
+
+    background:#fff2f2;
+    border:2px solid #dc3545;
+
+    color:#721c24;
+}
+
+.observacao h3{
+    margin-bottom:10px;
+    color:#dc3545;
+}
+
+.observacao ul{
+    padding-left:20px;
+}
+
+.observacao li{
+    margin-bottom:8px;
+    line-height:1.5;
+}
+
 @media (max-width: 768px){
 
     body{
